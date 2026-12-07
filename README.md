@@ -8,7 +8,7 @@ Predict `posted_rate` for truckload freight from lane, equipment, weight, date a
 data/                    train_test.csv, validation.csv, template + December inputs
 notebooks/solution.ipynb full pipeline: EDA, cleaning, features, validation, model, predictions
 score.py                 provided scorer (validates files, draws December chart)
-docs/                    original assessment brief
+docs/                    original assessment brief + Claude Code session transcript
 ```
 
 ## Setup
@@ -31,3 +31,10 @@ python score.py --predictions validation_predictions.csv --december-predictions 
 ```
 
 The scorer writes `scorer_results/candidate_december.png`.
+
+## AI assistance
+
+I used **Claude Code** (an AI coding assistant) during this assessment. The decisions (what to check, how to clean, which features and model to keep or drop) were made and reviewed by me, and the notebook comments are my own notes.
+
+The full working session is included for transparency: [`docs/claude_session_transcript.md`](docs/claude_session_transcript.md).
+It covers my messages and Claude's replies, with tool calls summarised and long outputs truncated. Private details (emails, accounts, download links) are redacted.
