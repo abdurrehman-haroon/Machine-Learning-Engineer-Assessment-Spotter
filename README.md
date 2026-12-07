@@ -2,12 +2,16 @@
 
 Predict `posted_rate` for truckload freight from lane, equipment, weight, date and market signals.
 
+**Report:** [`report.pdf`](report.pdf) covers the data findings, cleaning, validation and data split approach, model results and the December chart.
+
 ## Project layout
 
 ```
 data/                    train_test.csv, validation.csv, template + December inputs
 notebooks/solution.ipynb full pipeline: EDA, cleaning, features, validation, model, predictions
 score.py                 provided scorer (validates files, draws December chart)
+report.pdf               written report (validation, split approach, December chart)
+validation_predictions.csv  predictions for the 12,000 validation loads
 docs/                    original assessment brief + Claude Code session transcript
 ```
 
